@@ -1,0 +1,36 @@
+================================================================================
+CLINICAL PRACTICE GUIDELINE: RESPIRATORY DISORDERS - ASTHMA, COPD & PNEUMONIA
+Global Initiative for Chronic Obstructive Lung Disease (GOLD) & GINA Protocols
+Document Identifier: CPG-RESP-2026-v2
+Educational & Clinical Decision Support Protocol
+================================================================================
+
+1. ACUTE ASTHMA EXACERBATION TRIAGE
+- Moderate Exacerbation: Dyspnea with talking in phrases, pulse 100-120 bpm, SpO2 90-95% on room air, peak expiratory flow (PEF) 50-75% of personal best.
+  Management: Inhaled short-acting beta-2 agonist (SABA) 4-10 puffs via spacer every 20 minutes for 1 hour. Oral systemic corticosteroids (Prednisone 40-50 mg daily for 5-7 days).
+- Severe / Life-Threatening Exacerbation (Red Flag): Inability to speak in sentences, accessory muscle usage, silent chest, cyanosis, altered mental status, SpO2 < 90%.
+  Immediate action: High-flow oxygen to maintain SpO2 93-95%, continuous nebulized albuterol with ipratropium bromide, IV magnesium sulfate (2g over 20 min), urgent ICU transfer.
+
+2. CHRONIC OBSTRUCTIVE PULMONARY DISEASE (COPD) MANAGEMENT
+- ABCD Assessment Tool for Stable COPD:
+  Group A (Low symptoms, low risk): SABA or SAMA as needed.
+  Group B (High symptoms, low risk): Long-acting bronchodilator (LABA or LAMA).
+  Group E (High exacerbation risk: >= 2 moderate exacerbations or >= 1 hospitalization): Initial dual therapy with LABA + LAMA. Add inhaled corticosteroid (ICS) if blood eosinophil count >= 300 cells/uL.
+- Acute Exacerbation of COPD (AECOPD):
+  Triggered predominantly by tracheobronchial viral or bacterial infection.
+  First-line therapy: SABA/SAMA bronchodilators, systemic steroid (Prednisone 40 mg daily for 5 days).
+  Antibiotic therapy indicated if all 3 cardinal symptoms present (increased dyspnea, increased sputum volume, increased sputum purulence): Amoxicillin-Clavulanate, Azithromycin, or Doxycycline for 5 days.
+
+3. COMMUNITY-ACQUIRED PNEUMONIA (CAP)
+- Diagnostic Confirmation: New radiographic infiltrate plus clinical findings (fever, cough, purulent sputum, pleuritic chest pain, crackles).
+- CURB-65 Severity Score:
+  C - Confusion
+  U - Urea > 7 mmol/L (BUN > 19 mg/dL)
+  R - Respiratory rate >= 30 breaths/min
+  B - Blood pressure (Systolic < 90 mmHg or Diastolic <= 60 mmHg)
+  65 - Age >= 65 years
+  Score 0-1: Outpatient management appropriate.
+  Score 2: Short hospital stay or close outpatient monitoring.
+  Score 3-5: Inpatient hospitalization; consider ICU for score 4-5.
+
+Attribution Notice: Synthetic evidence document for multi-agent RAG verification. Mandatory doctor review required.

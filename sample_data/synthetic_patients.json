@@ -1,0 +1,65 @@
+[
+  {
+    "patient_id": 1,
+    "full_name": "James Henderson (DEMO)",
+    "email": "james.patient@cdss.local",
+    "date_of_birth": "1968-05-14",
+    "gender": "male",
+    "blood_group": "O+",
+    "allergies": "Penicillin, Sulfa drugs",
+    "assigned_doctor": "Dr. Alice Smith",
+    "conditions": [
+      {
+        "condition_name": "Essential Hypertension",
+        "diagnosis_date": "2020-03-12",
+        "status": "active"
+      },
+      {
+        "condition_name": "Hyperlipidemia",
+        "diagnosis_date": "2021-08-20",
+        "status": "active"
+      }
+    ],
+    "active_medications": [
+      {
+        "name": "Lisinopril",
+        "dosage": "20mg",
+        "frequency": "Once daily"
+      },
+      {
+        "name": "Atorvastatin",
+        "dosage": "40mg",
+        "frequency": "Once daily at bedtime"
+      }
+    ]
+  },
+  {
+    "patient_id": 2,
+    "full_name": "Elena Rodriguez (DEMO)",
+    "email": "elena.patient@cdss.local",
+    "date_of_birth": "1982-11-29",
+    "gender": "female",
+    "blood_group": "A-",
+    "allergies": "Aspirin, NSAIDs",
+    "assigned_doctor": "Dr. Robert Jones",
+    "conditions": [
+      {
+        "condition_name": "Mild Persistent Asthma",
+        "diagnosis_date": "2018-09-04",
+        "status": "active"
+      }
+    ],
+    "active_medications": [
+      {
+        "name": "Fluticasone/Salmeterol",
+        "dosage": "100/50 mcg",
+        "frequency": "1 puff BID"
+      },
+      {
+        "name": "Albuterol Inhaler",
+        "dosage": "90 mcg",
+        "frequency": "2 puffs PRN wheezing"
+      }
+    ]
+  }
+]

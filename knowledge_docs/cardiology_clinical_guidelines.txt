@@ -1,0 +1,35 @@
+================================================================================
+CLINICAL PRACTICE GUIDELINE: EVALUATION & MANAGEMENT OF CHEST PAIN & HYPERTENSION
+American College of Cardiology / European Society of Cardiology Evidence Synthesis
+Document Identifier: CPG-CARD-2026-v4
+Educational & Clinical Decision Support Protocol
+================================================================================
+
+1. CLINICAL TRIAGE & RED FLAGS (EMERGENCY LEVEL 1)
+Any patient presenting with the following high-risk characteristics requires immediate emergency medical services (EMS) dispatch, urgent 12-lead ECG within 10 minutes, and continuous cardiac monitoring:
+- Crushing, substernal chest pressure radiating to the left arm, neck, or jaw.
+- Associated diaphoresis, dyspnea, nausea, syncope, or presyncope.
+- Hemodynamic instability: Systolic Blood Pressure < 90 mmHg or Heart Rate > 120 bpm.
+- History of coronary artery disease with new or worsening crescendo angina pattern.
+- Electrocardiographic evidence of ST-segment elevation or new left bundle branch block.
+
+2. ADULT HYPERTENSION CLASSIFICATION & EVIDENCE THRESHOLDS
+Based on ACC/AHA clinical consensus guidelines:
+- Normal Blood Pressure: Systolic < 120 mmHg AND Diastolic < 80 mmHg.
+- Elevated Blood Pressure: Systolic 120-129 mmHg AND Diastolic < 80 mmHg.
+  Non-pharmacological lifestyle modification recommended (DASH diet, sodium reduction < 1500 mg/day, aerobic physical activity 150 min/week).
+- Stage 1 Hypertension: Systolic 130-139 mmHg OR Diastolic 80-89 mmHg.
+  Assess 10-year ASCVD risk. If ASCVD >= 10%, initiate single-agent pharmacological therapy (ACE-inhibitor, ARB, or Dihydropyridine CCB).
+- Stage 2 Hypertension: Systolic >= 140 mmHg OR Diastolic >= 90 mmHg.
+  Prompt initiation of dual first-line antihypertensive agents of different classes is recommended.
+- Hypertensive Crisis: Systolic > 180 mmHg and/or Diastolic > 120 mmHg.
+  Evaluate immediately for target organ damage (retinopathy, acute encephalopathy, aortic dissection, acute renal failure).
+
+3. HEART FAILURE WITH REDUCED EJECTION FRACTION (HFrEF)
+Guideline-Directed Medical Therapy (GDMT) Quadruple Foundation:
+1. ARNI (Sacubitril/Valsartan) or ACEi/ARB if ARNI not tolerated.
+2. Evidence-based Beta-Blocker (Carvedilol, Metoprolol Succinate, or Bisoprolol).
+3. Mineralocorticoid Receptor Antagonist (Spironolactone or Eplerenone).
+4. SGLT2 Inhibitor (Dapagliflozin or Empagliflozin).
+
+Attribution Notice: This guideline extract is intended for clinical decision support verification and educational validation only. Final assessment requires licensed physician clinical judgment.
