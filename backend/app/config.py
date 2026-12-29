@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     LLM_BASE_URL: str = "http://localhost:11434"
     LLM_MODEL: str = "llama3"
     EMBEDDING_MODEL: str = "BAAI/bge-small-en-v1.5"
-    CORS_ORIGINS: Union[List[str], str] = ["http://localhost:5173", "http://localhost:5174"]
+    CORS_ORIGINS: Union[List[str], str] = ["http://localhost:5173", "http://localhost:5174","https://clinical-cdss-frontend.vercel.app"]
     OCR_ENABLED: bool = False
 
     @field_validator("CORS_ORIGINS", mode="before")
